@@ -1,0 +1,30 @@
+{
+  "records": [
+    {
+      "id": 1,
+      "timestamp": "2026-06-24 18:12:18",
+      "question": "工作运势",
+      "spread": "three",
+      "cards": [
+        {
+          "name_cn": "圣杯五",
+          "name_en": "Five of Cups",
+          "is_reversed": false,
+          "meaning": "悲伤失落、专注失去、后悔难过、失望情绪、但仍有希望。"
+        },
+        {
+          "name_cn": "宝剑二",
+          "name_en": "Two of Swords",
+          "is_reversed": true,
+          "meaning": "信息不足、做出选择、面对真相、打破僵局、释放压力。"
+        },
+        {
+          "name_cn": "权杖三",
+          "name_en": "Three of Wands",
+          "is_reversed": false,
+          "meaning": "事业扩张、远见布局、国际合作、耐心等待成果、商机出现。"
+        }
+      ]
+    }
+  ]
+}

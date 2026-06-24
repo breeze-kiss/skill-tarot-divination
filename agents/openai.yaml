@@ -1,0 +1,8 @@
+interface:
+  display_name: "塔罗牌占卜"
+  short_description: "经典韦特塔罗占卜，78张牌库+多种牌阵+历史记录"
+  default_prompt: "Use $skill-tarot-divination to perform a tarot card reading for me."
+  brand_color: "#6B3FA0"
+
+policy:
+  allow_implicit_invocation: true
